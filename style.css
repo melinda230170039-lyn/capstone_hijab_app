@@ -1,0 +1,183 @@
+
+/* HIJABVISION AI - DARK TECH THEME */
+
+.stApp {
+    background:
+        radial-gradient(circle at 10% 10%, #172554 0%, transparent 35%),
+        radial-gradient(circle at 90% 20%, #312e81 0%, transparent 30%),
+        #080d1a;
+    color: #f8fafc;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.block-container {
+    max-width: 1100px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+h1, h2, h3, p, label {
+    color: #f8fafc !important;
+}
+
+.hero {
+    padding: 35px;
+    border: 1px solid rgba(0, 229, 255, 0.25);
+    border-radius: 22px;
+    background: linear-gradient(
+        135deg,
+        rgba(15, 23, 42, 0.95),
+        rgba(30, 27, 75, 0.85)
+    );
+    margin-bottom: 28px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+
+.hero-label {
+    color: #00e5ff;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.hero p {
+    color: #cbd5e1 !important;
+    font-size: 16px;
+}
+
+.panel {
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 18px;
+    padding: 24px;
+    margin: 12px 0;
+}
+
+.metric-card {
+    background: linear-gradient(145deg, #111c35, #17143d);
+    border: 1px solid rgba(0, 229, 255, 0.3);
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+}
+
+.metric-label {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.metric-value {
+    color: #00e5ff;
+    font-size: 27px;
+    font-weight: 800;
+    margin-top: 8px;
+}
+
+.stFileUploader {
+    background: rgba(15, 23, 42, 0.7);
+    border: 1px dashed #00bcd4;
+    border-radius: 14px;
+    padding: 15px;
+}
+
+.stButton > button {
+    background: linear-gradient(90deg, #0891b2, #7c3aed);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.stButton > button:hover {
+    border: 1px solid #00e5ff;
+    color: white;
+    box-shadow: 0 0 18px rgba(0, 229, 255, 0.35);
+}
+
+div[data-testid="stProgressBar"] > div > div {
+    background: linear-gradient(90deg, #06b6d4, #8b5cf6);
+}
+
+footer {
+    visibility: hidden;
+}
+
+
+/* AI IMAGE UPLOAD PANEL */
+
+div[data-testid="stFileUploader"] {
+    background: linear-gradient(
+        145deg,
+        rgba(8, 47, 73, 0.35),
+        rgba(49, 46, 129, 0.25)
+    );
+    border: 1px dashed #00e5ff;
+    border-radius: 18px;
+    padding: 22px;
+    transition: all 0.3s ease;
+}
+
+div[data-testid="stFileUploader"]:hover {
+    border-color: #a78bfa;
+    box-shadow: 0 0 22px rgba(0, 229, 255, 0.18);
+}
+
+/* SECTION HEADINGS */
+
+h3 {
+    letter-spacing: 1px;
+}
+
+/* IMAGE PREVIEW */
+
+div[data-testid="stImage"] {
+    border: 1px solid rgba(0, 229, 255, 0.25);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+/* RESULT PROGRESS */
+
+div[data-testid="stProgressBar"] {
+    background: rgba(148, 163, 184, 0.15);
+    border-radius: 20px;
+}
+
+
+/* AI CLASSIFICATION RESULT */
+
+.metric-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(0, 229, 255, 0.18);
+}
+
+.metric-value {
+    text-shadow: 0 0 12px rgba(0, 229, 255, 0.25);
+}
+
+/* RESULT INFORMATION */
+
+div[data-testid="stAlert"] {
+    border-radius: 14px;
+    border: 1px solid rgba(0, 229, 255, 0.2);
+}
+
+/* FOOTER */
+
+footer {
+    visibility: hidden;
+}
+
