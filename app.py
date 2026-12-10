@@ -256,16 +256,13 @@ else:
 # ==============================
 
 if selected_image is not None:
-
     img = Image.open(selected_image).convert("RGB")
 
-    st.markdown("### ◈ IMAGE PREVIEW")
+    if sumber_gambar == "Kamera Foto":
+        img = img.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
 
-    st.image(
-        img,
-        caption="Gambar siap dianalisis",
-        use_container_width=True
-    )
+    st.markdown("### ◈ IMAGE PREVIEW")
+    st.image(img, caption="Gambar siap dianalisis", use_container_width=True)
 
     st.write("")
 
